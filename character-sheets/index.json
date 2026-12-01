@@ -125,9 +125,9 @@
     {
       "id": "dnd-5e-2024",
       "name": "D&D 5th Edition (2024)",
-      "version": "1.82.0",
+      "version": "1.83.0",
       "path": "character-sheets/dnd-5e-2024/dnd-5e-2024.json",
-      "sha256": "764e6fba206610731a9649fd1d2ef4628b527e55fa109e00e69eff2be5adafbd",
+      "sha256": "89969e7853c40957e4e6675bc50f6992b13a7cc9f47225704453c01863d2eab5",
       "custom_layout": true,
       "custom_mobile_layout": true,
       "field_count": 139,
