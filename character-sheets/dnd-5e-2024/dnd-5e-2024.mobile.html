@@ -627,7 +627,7 @@
 
   <section class="box">
     <h3 class="box-heading">Level-ups</h3>
-    <div class="adv-list"><g-field name="advancements" label="" readonly="" /></div><g-if test="len(advancements) &gt; 0"><div class="undo-level-action"><g-action name="undo_level_up" label="Undo Last Level" class="undo-level"></g-action></div></g-if>
+    <div class="adv-list"><g-repeat over="advancements"><div class="adv-card"><div><span class="tiny">Level</span> <g-value formula="row.at_level" /></div><div><span class="tiny">Class</span> <g-value formula="row.class" /></div><div><span class="tiny">Hit die</span> <g-value formula="row.hit_die" /></div><div><span class="tiny">HP (0 = avg)</span> <g-value formula="row.hp" /></div><div class="adv-wide"><span class="tiny">Choice</span> <g-value formula="row.choice" /></div><g-if test="row.plus2"><div class="adv-ability"><span class="tiny">+2</span> <g-value formula="row.plus2" /></div></g-if><g-if test="row.plus1a"><div class="adv-ability"><span class="tiny">+1</span> <g-value formula="row.plus1a" /></div></g-if><g-if test="row.plus1b"><div class="adv-ability"><span class="tiny">+1</span> <g-value formula="row.plus1b" /></div></g-if><div class="adv-wide"><span class="tiny">Notes</span> <g-value formula="row.notes" /></div></div></g-repeat><g-if test="len(advancements) == 0"><p class="tiny">One card per level, written by Level up.</p></g-if></div><g-if test="len(advancements) &gt; 0"><div class="undo-level-action"><g-action name="undo_level_up" label="Undo Last Level" class="undo-level"></g-action></div></g-if>
   </section>
 
   <section class="box">
