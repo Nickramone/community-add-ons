@@ -427,3 +427,9 @@ themselves is a separate download and carries the same notice.
   and Party Magic Items (every magic item on the party's active characters,
   with its owner and whether it is attuned). Needs the Grimoire fork from
   `2f8f2640`
+
+- **Phone layout and species spells** (1.89.0): on a phone, Gear leaves the
+  catalogue columns to the row details so names and Qty read, and each level
+  of Level-ups is a small card. *Species (chosen later)* no longer carries
+  spell grants of its own (picking the lineage already gives them), and the
+  missing species spells action no longer reads the list it adds to.

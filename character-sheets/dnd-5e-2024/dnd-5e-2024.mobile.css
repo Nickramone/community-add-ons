@@ -1173,3 +1173,50 @@
   font-size: 14px;
   cursor: pointer;
 }
+
+/* 1.89.0: Gear on a phone. Names wrap between words, the catalogue columns are
+   left to the row's details, and Qty keeps room for its number. */
+.gear-list .gc-content-list { overflow-x: auto; }
+.gear-list table { word-break: normal; overflow-wrap: normal; }
+.gear-list thead th:nth-child(2),
+.gear-list thead th:nth-child(3),
+.gear-list tbody td:nth-child(2):not([colspan]),
+.gear-list tbody td:nth-child(3):not([colspan]) { display: none; }
+.eq-list thead th:nth-child(4),
+.eq-list tbody td:nth-child(4):not([colspan]) { display: none; }
+.gear-list td, .gear-list th { padding: 6px 4px !important; }
+.gear-list td input[type="number"] {
+  width: 52px !important;
+  min-width: 52px;
+  padding: 6px 2px !important;
+  text-align: center;
+}
+
+/* Level-ups: each level a small card instead of nine squeezed columns. */
+.adv-list .gc-list > div > div:first-child { display: none !important; }
+.adv-list .gc-list > div > div {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2px 8px !important;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  word-break: normal;
+}
+.adv-list .gc-list > div > div > div:nth-child(5),
+.adv-list .gc-list > div > div > div:nth-child(9) { grid-column: 1 / -1; }
+.adv-list .gc-list > div > div > div::before {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.adv-list .gc-list > div > div > div:nth-child(1)::before { content: "Level"; }
+.adv-list .gc-list > div > div > div:nth-child(2)::before { content: "Class"; }
+.adv-list .gc-list > div > div > div:nth-child(3)::before { content: "Hit die"; }
+.adv-list .gc-list > div > div > div:nth-child(4)::before { content: "HP (0 = avg)"; }
+.adv-list .gc-list > div > div > div:nth-child(5)::before { content: "Choice"; }
+.adv-list .gc-list > div > div > div:nth-child(6)::before { content: "+2"; }
+.adv-list .gc-list > div > div > div:nth-child(7)::before { content: "+1"; }
+.adv-list .gc-list > div > div > div:nth-child(8)::before { content: "+1"; }
+.adv-list .gc-list > div > div > div:nth-child(9)::before { content: "Notes"; }

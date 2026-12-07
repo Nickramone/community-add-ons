@@ -543,13 +543,13 @@
 
   <section class="box">
     <h3 class="box-heading">Equipment</h3>
-    <g-field name="equipment" label="" />
+    <div class="gear-list eq-list"><g-field name="equipment" label="" /></div>
     <span class="tiny">Carrying <g-value name="carried_weight" /> of <g-value name="carry_capacity" /> lb</span>
   </section>
 
   <section class="box">
     <h3 class="box-heading">Magic Items</h3>
-    <g-field name="magic_items" label="" />
+    <div class="gear-list"><g-field name="magic_items" label="" /></div>
   </section>
 
   <section class="box stat">
@@ -627,7 +627,7 @@
 
   <section class="box">
     <h3 class="box-heading">Level-ups</h3>
-    <g-field name="advancements" label="" readonly="" /><g-if test="len(advancements) &gt; 0"><div class="undo-level-action"><g-action name="undo_level_up" label="Undo Last Level" class="undo-level"></g-action></div></g-if>
+    <div class="adv-list"><g-field name="advancements" label="" readonly="" /></div><g-if test="len(advancements) &gt; 0"><div class="undo-level-action"><g-action name="undo_level_up" label="Undo Last Level" class="undo-level"></g-action></div></g-if>
   </section>
 
   <section class="box">
