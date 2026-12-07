@@ -304,8 +304,12 @@
             "description": "content_ref/content_list: a formula reading the candidate as entry beside the character, shown beside each name in the catalog browser (entry.mastery) (the Nickramone fork today)."
           },
           "from_campaign": {
-            "enum": ["house_rules"],
-            "description": "checkbox only: the value comes from the character's campaign, here whether it plays its house rules; the player cannot change it and a stored value is ignored (the Nickramone fork today)."
+            "anyOf": [
+              { "enum": ["house_rules", "in_party", "party_edited", "party_log"] },
+              { "type": "string", "pattern": "^party:[a-z][a-z0-9_]{0,39}$" },
+              { "type": "string", "pattern": "^party_list:[A-Za-z][A-Za-z0-9_]{0,99}$" }
+            ],
+            "description": "The value comes from the character's campaign, and a stored value is ignored (the Nickramone fork today). house_rules (checkbox): whether it plays its house rules. in_party (checkbox): whether the character sits at a table with a GM besides its player. party:<key> (number): a value the whole party shares, edited from any sheet at the table and written to the campaign. party_edited, party_log (text or textarea): who changed a shared value last, and the latest changes as Markdown lines. party_list:<field> (list): the rows of <field> on every active character of the campaign, sorted by name, each with owner and player added; read-only."
           },
           "filter_from": {
             "type": "object",
