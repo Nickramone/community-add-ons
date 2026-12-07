@@ -23,7 +23,8 @@ species, the other details, portrait, appearance and backstory) and **Notes**.
 - **Automatic features**: Jack of All Trades adds half the Proficiency Bonus
   (rounded down) to skills without proficiency; Draconic Resilience adds one hit
   point per Sorcerer level to the maximum; Elven Chain never counts as armour
-  worn without training
+  worn without training. A ↺ button beside the maximum hit points, shown when
+  they were adjusted by hand, takes the adjustment back to 0
 - **Level up button** under Level: asks for the hit points rolled (0 = the
   average), then, on the levels your class grants one, an Ability Score
   Improvement (+2, or +1/+1) or a feat you qualify for (General, or an Epic
