@@ -20,6 +20,10 @@ species, the other details, portrait, appearance and backstory) and **Notes**.
   subclass, spells). The level, maximum hit points (first level at the full
   die) and the Proficiency Bonus follow the rows; a sheet with no rows keeps
   using the Level field. The ASI picks add to the ability scores
+- **Automatic features**: Jack of All Trades adds half the Proficiency Bonus
+  (rounded down) to skills without proficiency; Draconic Resilience adds one hit
+  point per Sorcerer level to the maximum; Elven Chain never counts as armour
+  worn without training
 - **Level up button** under Level: asks for the hit points rolled (0 = the
   average), then, on the levels your class grants one, an Ability Score
   Improvement (+2, or +1/+1) or a feat you qualify for (General, or an Epic
