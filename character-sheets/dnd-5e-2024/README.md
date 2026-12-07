@@ -421,3 +421,9 @@ The credit Grimoire displays, reproduced in `attribution`:
 This sheet reproduces the *structure* of a character, not the text of the rules.
 No artwork or page scans are included. A content pack carrying SRD entries
 themselves is a separate download and carries the same notice.
+- **What the party shares** (1.88.0): Coins is now Personal coins. For a
+  character in a campaign with a GM besides its player, the sheet adds Party
+  coins (shared by the whole table, with who changed them last and a history)
+  and Party Magic Items (every magic item on the party's active characters,
+  with its owner and whether it is attuned). Needs the Grimoire fork from
+  `2f8f2640`

@@ -531,7 +531,7 @@
 <g-tab title="Gear">
 
   <section class="box">
-    <h3 class="box-heading">Coins</h3>
+    <h3 class="box-heading">Personal coins</h3>
     <div class="coins">
       <div class="cell"><span class="tiny">CP</span><g-field name="cp" label="" variant="compact" /></div>
       <div class="cell"><span class="tiny">SP</span><g-field name="sp" label="" variant="compact" /></div>
@@ -558,6 +558,25 @@
     <span class="tiny centre">Equipped: <g-value name="equipped_magic_count" /></span>
     <span class="tiny centre">Tick Eq. and Attuned beside an item in Magic Items.</span>
   </section>
+
+  <g-if test="in_party">
+    <section class="box">
+      <h3 class="box-heading">Party coins</h3>
+      <div class="coins">
+        <div class="cell"><span class="tiny">CP</span><g-field name="party_cp" label="" variant="compact" /></div>
+        <div class="cell"><span class="tiny">SP</span><g-field name="party_sp" label="" variant="compact" /></div>
+        <div class="cell"><span class="tiny">EP</span><g-field name="party_ep" label="" variant="compact" /></div>
+        <div class="cell"><span class="tiny">GP</span><g-field name="party_gp" label="" variant="compact" /></div>
+        <div class="cell"><span class="tiny">PP</span><g-field name="party_pp" label="" variant="compact" /></div>
+      </div>
+      <g-if test="party_edited != ''"><span class="tiny">Last change: <g-value formula="party_edited" /></span></g-if>
+      <details class="sub party-log"><summary>History</summary><g-value name="party_log" markdown="" /></details>
+    </section>
+    <section class="box">
+      <h3 class="box-heading">Party Magic Items</h3>
+      <g-repeat over="party_magic_items"><details class="party-item"><summary><strong><g-value formula="row.name" /></strong> <span class="tiny"><g-value formula="row.owner" /></span><g-if test="row.attuned"> <span class="tiny">· Attuned</span></g-if></summary><g-value formula="row.description" markdown="" /></details></g-repeat>
+    </section>
+  </g-if>
 
 </g-tab>
 

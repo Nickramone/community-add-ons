@@ -1144,3 +1144,10 @@
   color: var(--bg-card, #1b1b1b);
   background: var(--danger, #c0392b);
 }
+
+/* 1.88.0: the party's magic items, each opening its description */
+.party-item > summary {
+  padding: 2px 0;
+  font-size: 12px;
+  cursor: pointer;
+}
