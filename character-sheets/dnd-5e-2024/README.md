@@ -25,6 +25,10 @@ species, the other details, portrait, appearance and backstory) and **Notes**.
   point per Sorcerer level to the maximum; Elven Chain never counts as armour
   worn without training. A ↺ button beside the maximum hit points, shown when
   they were adjusted by hand, takes the adjustment back to 0
+- **Temporary ability changes**: − and + beside each ability score raise or
+  lower it for a while (a curse, a potion, a drained score), modifier, saves,
+  skills and Constitution hit points following; the score shows Temp and a ↺
+  button that takes the change back to 0
 - **Level up button** under Level: asks for the hit points rolled (0 = the
   average), then, on the levels your class grants one, an Ability Score
   Improvement (+2, or +1/+1) or a feat you qualify for (General, or an Epic
@@ -433,3 +437,9 @@ themselves is a separate download and carries the same notice.
   of Level-ups is a small card. *Species (chosen later)* no longer carries
   spell grants of its own (picking the lineage already gives them), and the
   missing species spells action no longer reads the list it adds to.
+
+- **Temporary ability changes** (1.90.0): − and + beside each ability score
+  change it for a while (`<ability>_temp`, added to the score, never below 1);
+  while it is not 0 the caption shows Temp with the change and a ↺ button that
+  takes it back. The Items column in Story leaves it out. Needs the Grimoire
+  fork from `660c4c92` (up to 60 actions).

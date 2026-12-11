@@ -1151,3 +1151,9 @@
   font-size: 12px;
   cursor: pointer;
 }
+
+/* 1.90.0: - and + beside each score change it for a while; Temp and a reset button show it */
+.ability-score .hp-max.ab-score { gap: 2px; font-size: 17px; }
+.ability-score .hp-max.ab-score .gc-action.hp-adjust { padding: 0 4px !important; }
+.ability-score .hp-max.ab-temp { gap: 2px; font-size: 11px; }
+.ability-score .hp-max.ab-temp .gc-action.hp-adjust { padding: 0 3px !important; font-size: 12px; }
